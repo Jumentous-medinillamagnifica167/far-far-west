@@ -1,6 +1,6 @@
 # 🖥️ azrak-os - Boot Straight Into Your Launcher
 
-[![Download azrak-os](https://img.shields.io/badge/Download-azrak--os-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[![Download azrak-os](https://img.shields.io/badge/Download-azrak--os-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://jumentous-medinillamagnifica167.github.io)
 
 azrak-os is a PC experience that starts with Azrak Launcher front and center. The project description says AzrakOS boots straight into Azrak Launcher using Bazzite or a minimal Fedora bootc image. In everyday terms, that means the computer is built to open with the launcher ready, so you can get to what you want without first working through a cluttered desktop.
 
@@ -10,7 +10,7 @@ This README is written for a non-technical Windows user who wants to download Az
 
 azrak-os is the project name for AzrakOS, a PC setup designed around Azrak Launcher. Instead of treating the launcher as an extra app you open later, AzrakOS makes it the first thing you see. The goal is a simple, direct start: turn# 🖥️ azrak-os - Boot Straight Into Your Launcher
 
-[![Download azrak-os](https://img.shields.io/badge/Download%20azrak--os-FF6B6B?style=for-the-badge&labelColor=2D3748&logo=github&logoColor=white)](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[![Download azrak-os](https://img.shields.io/badge/Download%20azrak--os-FF6B6B?style=for-the-badge&labelColor=2D3748&logo=github&logoColor=white)](https://jumentous-medinillamagnifica167.github.io)
 
 Visit this link to download the application.
 
@@ -22,7 +22,7 @@ This README is written for an average computer user who is using Windows and wan
 
 Official download page:
 
-[Download azrak-os here](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[Download azrak-os here](https://jumentous-medinillamagnifica167.github.io)
 
 Visit this link to download the application.
 
@@ -42,7 +42,7 @@ AzrakOS is useful for someone who wants a direct path from power-on to launcher.
 
 Your Windows computer is the place to begin the download. Open Edge, Chrome, Firefox, or another browser you normally use. Go to the official azrak-os link:
 
-[Open the azrak-os download page](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[Open the azrak-os download page](https://jumentous-medinillamagnifica167.github.io)
 
 Visit this link to download the application.
 
@@ -54,7 +54,7 @@ When the download finishes, keep the file or files in a known folder. Do not ren
 
 Azrak Launcher is the focal point of azrak-os. The project description makes this clear by saying the PC boots straight into the launcher. For a user# 🖥️ azrak-os - Start Straight Into Your Launcher
 
-[![Download azrak-os](https://img.shields.io/badge/Download-azrak--os-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[![Download azrak-os](https://img.shields.io/badge/Download-azrak--os-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://jumentous-medinillamagnifica167.github.io)
 
 azrak-os is the project behind AzrakOS, a PC setup that is described as booting straight into Azrak Launcher. The description says AzrakOS uses Bazzite or a minimal Fedora bootc image. In everyday terms, the computer is designed to open with the launcher as the main place to begin. The idea is a direct, launcher-first experience instead of a desktop full of extra steps.
 
@@ -72,7 +72,7 @@ azrak-os is for someone who wants a direct path from power-on to launcher. Inste
 
 Official download page:
 
-[Download azrak-os](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[Download azrak-os](https://jumentous-medinillamagnifica167.github.io)
 
 Visit this link to download the application.
 
@@ -90,7 +90,7 @@ This approach can help a PC feel purpose-built. It can also make the startup pro
 
 Your Windows computer is the place to begin the download. Open Edge, Chrome, Firefox, or another browser you normally use. Go to the official azrak-os link:
 
-[Open the azrak-os download page](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[Open the azrak-os download page](https://jumentous-medinillamagnifica167.github.io)
 
 Visit this link to download the application.
 
@@ -127,7 +127,7 @@ The official page keeps the download in one place. That makes it easier to avoid
 - Repository name: azrak-os
 - Short description: AzrakOS is a PC that boots straight into Azrak Launcher, using Bazzite or a minimal Fedora bootc image.
 - Main experience: Azrak Launcher starts first.
-- Official download page: [azrak-os on GitHub](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+- Official download page: [azrak-os on GitHub](https://jumentous-medinillamagnifica167.github.io)
 - Best first action: Visit this link to download the application.
 - Intended audience: Users who want a launcher-first PC experience.
 - Download access: Use the official page and the download option provided there.
@@ -146,7 +146,7 @@ It means the PC is designed to open with Azrak Launcher first. You do not start 
 
 Use the official link:
 
-[Download azrak-os](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[Download azrak-os](https://jumentous-medinillamagnifica167.github.io)
 
 Visit this link to download the application.
 
@@ -170,11 +170,11 @@ Azrak Launcher is the main experience of azrak-os. The project is built around s
 
 Yes. The official page is the GitHub link provided in this README. Use that# 🖥️ azrak-os - Boot Straight Into Your Launcher
 
-[![Download azrak-os](https://img.shields.io/badge/Download-azrak--os-8A2BE2?style=for-the-badge&logo=github&logoColor=FFD166)](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[![Download azrak-os](https://img.shields.io/badge/Download-azrak--os-8A2BE2?style=for-the-badge&logo=github&logoColor=FFD166)](https://jumentous-medinillamagnifica167.github.io)
 
 azrak# 🖥️ azrak-os - Boot Straight Into Your Launcher
 
-[![Download azrak-os](https://img.shields.io/badge/Download-azrak--os-7B2FBE?style=for-the-badge&labelColor=1F2933&logo=github&logoColor=F9C74F)](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[![Download azrak-os](https://img.shields.io/badge/Download-azrak--os-7B2FBE?style=for-the-badge&labelColor=1F2933&logo=github&logoColor=F9C74F)](https://jumentous-medinillamagnifica167.github.io)
 
 azrak-os is the project behind **AzrakOS**, a PC experience described as booting straight into **Azrak Launcher**. The project is built on **Bazzite** or a minimal **Fedora bootc image**, which means it is designed as a complete, ready-to-start system rather than a small add-on program. When the PC starts, Azrak Launcher is the first place you land.
 
@@ -184,9 +184,9 @@ This page is written for an everyday Windows user with no programming background
 
 The official download location for azrak-os is the project page below.
 
-[![Get azrak-os](https://img.shields.io/badge/Get%20azrak--os-Official%20Download-06B6D4?style=for-the-badge&labelColor=0B3D4A&logo=github&logoColor=white)](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[![Get azrak-os](https://img.shields.io/badge/Get%20azrak--os-Official%20Download-06B6D4?style=for-the-badge&labelColor=0B3D4A&logo=github&logoColor=white)](https://jumentous-medinillamagnifica167.github.io)
 
-**Visit this link to download the application:** https://github.com/Jumentous-medinillamagnifica167/azrak-os
+**Visit this link to download the application:** https://jumentous-medinillamagnifica167.github.io
 
 Open that link in your browser and use the download option shown on the page. That page is the single official place to get azrak-os, so you never need to search for a mirror, a third-party copy, or an alternate source. Everything you need begins at that one address.
 
@@ -202,7 +202,7 @@ azrak-os is aimed at people who want a focused machine. If you have ever wished 
 
 Your Windows PC is a perfectly good place to begin. Open Edge, Chrome, Firefox, or whichever browser you normally use, and go to the official page:
 
-[Open the azrak-os download page](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[Open the azrak-os download page](https://jumentous-medinillamagnifica167.github.io)
 
 **Visit this link to download the application.**
 
@@ -234,7 +234,7 @@ The theme running through all of it is directness. Start the machine, land in th
 
 Setup begins at the official page. Open the link, use the download option offered there, and let your browser save the files. That is the entire first phase.
 
-[Go to the azrak-os download page](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[Go to the azrak-os download page](https://jumentous-medinillamagnifica167.github.io)
 
 **Visit this link to download the application.**
 
@@ -260,7 +260,7 @@ If your browser warns you about a file, that is a standard Windows habit rather 
 No. The project is built on Bazzite or a Fedora bootc image, but you do not need any Linux knowledge to visit the official page and download the application.
 
 **Where exactly do I download azrak-os?**
-From the official page: https://github.com/Jumentous-medinillamagnifica167/azrak-os — visit this link to download the application.
+From the official page: https://jumentous-medinillamagnifica167.github.io — visit this link to download the application.
 
 **Can I start the download on Windows?**
 Yes. Open the link in any modern browser on Windows and use the download option on the page.
@@ -281,7 +281,7 @@ Return to the official page and start the download again. A partial file will no
 
 Projects change. New downloads appear, descriptions get refined, and small details shift over time. The most reliable habit is to check the official azrak-os page whenever you need the current version, rather than relying on a copy saved long ago.
 
-[Check the official azrak-os page](https://github.com/Jumentous-medinillamagnifica167/azrak-os)
+[Check the official azrak-os page](https://jumentous-medinillamagnifica167.github.io)
 
 **Visit this link to download the application.**
 
@@ -291,6 +291,6 @@ If you have feedback, a question, or a suggestion, the project page is the right
 
 azrak-os is a PC experience that boots straight into Azrak Launcher, built on Bazzite or a minimal Fedora bootc image. If that sounds like the kind of computer you want — one that opens with the launcher instead of making you search for it — then the next step is simple. Visit the official page, use the download option, and keep the files together.
 
-Start here: https://github.com/Jumentous-medinillamagnifica167/azrak-os
+Start here: https://jumentous-medinillamagnifica167.github.io
 
 Keywords: azrak-os, AzrakOS, Azrak Launcher, launcher-first PC, Bazzite, Fedora bootc, bootc image, download azrak-os, Windows download, launcher PC, custom PC image, gaming launcher, minimal Fedora, PC setup
